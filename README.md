@@ -63,4 +63,4 @@ Invalid entries (bad URL, non-64-hex checksum, duplicate target) are rejected an
 | `popularity` | no | Number used by the **Recommended** sort (higher first). Existing extras use `stars × 100`. |
 | `extract_file` | no | If the download is a zip, the file to extract from it. |
 
-`category`, `icon`, `featured`, `popularity`, `note_en` and `note_fa` are extensions understood by PayloadSync on top of the regular payload-catalog format.
+`category`, `icon`, `popularity`, `note_en` and `note_fa` are extensions understood by PayloadSync on top of the regular payload-catalog format.
