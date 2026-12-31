@@ -202,10 +202,10 @@
       "version": "v0.7.1",
       "last_update": "2026-12-19",
       "category": "Games",
-      "source": "https://discord.gg/B9w7YzKU6",
-      "description": "GTA VI mod menu — distributed through Discord, no GitHub repository (ELF mirrored on GitHub)",
-      "note_en": "LeonidaLoader is a GTA VI mod menu for jailbroken PS5 consoles. It is distributed through the author's Discord and has no GitHub repository of its own; this entry downloads the ELF from the public tamarindmonkey/ps5-payloads-mirror GitHub release mirror and verifies its SHA-256.",
-      "note_fa": "لئونیدا لودر یک مود منوی GTA VI برای کنسول‌های جیلبریک‌شدهٔ PS5 است. این پیلود از طریق دیسکورد نویسنده منتشر می‌شود و ریپوی گیت‌هاب ندارد؛ این ورودی فایل ELF را از آینهٔ عمومی گیت‌هاب tamarindmonkey/ps5-payloads-mirror دریافت و SHA-256 آن را بررسی می‌کند.",
+      "source": "https://discord.gg/xFGK9vnve6",
+      "description": "GTA VI mod menu by AlexZero (GoodFeelings) — Discord-only, no GitHub repository (ELF mirrored on GitHub)",
+      "note_en": "LeonidaLoader (Leonida Menu) is AlexZero's GTA VI story-mode mod menu for jailbroken PS5 consoles, from the GoodFeelings team (goodfeelings.cc/leonida). It is distributed through the GoodFeelings Discord and has no GitHub repository of its own; this entry downloads the ELF from the public tamarindmonkey/ps5-payloads-mirror GitHub release mirror and verifies its SHA-256.",
+      "note_fa": "لئونیدا لودر (Leonida Menu) مود منوی حالت داستانی GTA VI از AlexZero و تیم GoodFeelings برای کنسول‌های جیلبریک‌شدهٔ PS5 است (سایت رسمی: goodfeelings.cc/leonida). این پیلود از طریق دیسکورد GoodFeelings منتشر می‌شود و ریپوی گیت‌هاب ندارد؛ این ورودی فایل ELF را از آینهٔ عمومی گیت‌هاب tamarindmonkey/ps5-payloads-mirror دریافت و SHA-256 آن را بررسی می‌کند.",
       "popularity": 9500
     }
   ]
