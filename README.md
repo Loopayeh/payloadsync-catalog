@@ -55,7 +55,7 @@ Invalid entries (bad URL, non-64-hex checksum, duplicate target) are rejected an
 | `version` | recommended | Version string compared with PS5 Payload Manager rules (`v` prefix optional, numeric/alpha tokens, pre-release suffixes). |
 | `last_update` | recommended | `YYYY-MM-DD`; tie-breaker when versions compare equal. |
 | `category` | no | One of: `System & Jailbreak`, `Games`, `Networking & Servers`, `Files & Saves`, `Utilities & Tools`, `Loaders`, `Monitoring & Debugging`. |
-| `source` | recommended | GitHub repository/releases page (the details panel shows owner/repo and links to it). |
+| `source` | recommended | GitHub repository/releases page, or a Discord invite for Discord-only payloads (the details panel shows and links to it; payloads without a GitHub repo simply show the source URL). |
 | `description` | recommended | Short one-liner for cards/search (fallback when there are no notes). |
 | `note_en` | recommended | Long English note for the details panel. |
 | `note_fa` | recommended | Long Persian note for the فارسی mode of the details panel. |
