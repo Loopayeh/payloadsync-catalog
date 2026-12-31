@@ -355,6 +355,21 @@
       "tags": [
         "gta-vi"
       ]
+    },
+    {
+      "id": "loopayeh-host",
+      "name": "Loopayeh Host",
+      "filename": "loopayeh-host_v1.00.elf",
+      "url": "https://github.com/Loopayeh/loopayeh-host/releases/download/1.00/loopayeh-host_v1.00.elf",
+      "checksum": "ef49246476189d386857b4fe8baaddc66b7741cc2092353813b016bda3e3a037",
+      "version": "1.00",
+      "last_update": "2026-12-31",
+      "category": "Networking & Servers",
+      "source": "https://github.com/Loopayeh/loopayeh-host/releases",
+      "description": "PS5 User's Guide DNS/HTTPS host for firmware 14.00–14.42 running the ElNino chain (BreadJS, Ascend & GK1899); this ELF installs the Loopayeh Autoloader app.",
+      "note_en": "Installer ELF for Loopayeh Host v1.00 on a jailbroken PS5: send it with elfldr or Payload Manager and it installs the Loopayeh Autoloader 1.00 homescreen app, which then runs offline from cache. Loopayeh Host is a local, offline DNS/HTTPS host for the PS5 User's Guide on firmware 14.00–14.42 (14.00, 14.10, 14.20, 14.22, 14.23, 14.40, 14.42): it DNS-spoofs manuals.playstation.net to the PC, serves the bundled page over HTTPS (443) and the installer ELF over HTTP (80) to elfldr, and the page runs the ElNino exploit chain by BreadJS, Ascend & GK1899. The Windows host tools (loopayeh-host_v1.00.exe and loopayeh-host_v1.00.py) are separate downloads on the release page — this library entry is only the console-side ELF. After the chain completes, set the PS5 DNS back to Automatic and reboot, then launch Loopayeh Autoloader from the homescreen. Host, UI and packaging by Loopayeh; the PC host / User's Guide idea is credited to itsPLK's PS5 WebKit Autoloader.",
+      "note_fa": "فایل ELF نصاب برای Loopayeh Host نسخهٔ 1.00 روی PS5 جیل‌بریک‌شده: آن را با elfldr یا Payload Manager ارسال کنید تا اپلیکیشن Loopayeh Autoloader نسخهٔ 1.00 روی صفحهٔ اصلی نصب شود و سپس به‌صورت آفلاین از کش اجرا شود. Loopayeh Host یک هاست محلی و آفلاین DNS/HTTPS برای بخش User's Guide کنسول PS5 روی فریمور 14.00 تا 14.42 است (14.00، 14.10، 14.20، 14.22، 14.23، 14.40، 14.42): آدرس manuals.playstation.net را به IP کامپیوتر هدایت می‌کند، صفحهٔ بسته‌بندی‌شده را از طریق HTTPS روی پورت ۴۴۳ و فایل نصاب ELF را از طریق HTTP روی پورت ۸۰ برای elfldr سرو می‌کند و صفحه زنجیرهٔ اکسپلویت ElNino ساختهٔ BreadJS، Ascend و GK1899 را اجرا می‌کند. ابزارهای هاست ویندوز (فایل‌های loopayeh-host_v1.00.exe و loopayeh-host_v1.00.py) دانلودهای جداگانه‌ای در صفحهٔ ریلیز هستند — این ورودی کتابخانه فقط شامل فایل ELF مخصوص کنسول است. پس از تکمیل زنجیره، DNS کنسول PS5 را به حالت خودکار برگردانید و ری‌استارت کنید، سپس Loopayeh Autoloader را از صفحهٔ اصلی اجرا کنید. نام، رابط کاربری و بسته‌بندی توسط Loopayeh؛ ایدهٔ هاست کامپیوتر و User's Guide به PS5 WebKit Autoloader از itsPLK اعتبار داده می‌شود.",
+      "popularity": 500
     }
   ]
 }
