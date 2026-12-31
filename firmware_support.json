@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "updated": "2026-12-31",
+  "payloads": {
+    "webkit-autoloader-installer": "7.00-13.60",
+    "kstuff-ng": "1.00-13.60",
+    "kstuff-ng-p2k": "1.00-14.42",
+    "loopayeh-webkit-autoloader": "14.00-14.42"
+  }
+}
