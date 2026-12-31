@@ -39,7 +39,8 @@ Invalid entries (bad URL, non-64-hex checksum, duplicate target) are rejected an
       "note_en": "Longer English description shown in the details panel.",
       "note_fa": "توضیح کامل فارسی برای حالت فارسی.",
       "icon": "data:image/png;base64,...",
-      "popularity": 0
+      "popularity": 0,
+      "tags": ["gta-vi"]
     }
   ]
 }
@@ -47,7 +48,7 @@ Invalid entries (bad URL, non-64-hex checksum, duplicate target) are rejected an
 
 | Field | Required | Meaning |
 | --- | --- | --- |
-| `id` | recommended | Stable id (`a-z 0-9 . _ -`). The USB target file becomes `id` + extension (`.elf`/`.bin`). Defaults to a slug of `name`. |
+| `id` | recommended | Stable id (`a-z 0-9 . _ -`). The USB target file becomes `id` + extension taken from `filename` (e.g. `.elf`, `.bin`, `.zip`, `.exe`). Defaults to a slug of `name`. |
 | `name` | yes | Display name. |
 | `filename` | yes | Release asset file name (shown as "Package" and used in logs). |
 | `url` | yes | Direct `https://` download URL of the payload. |
@@ -59,8 +60,9 @@ Invalid entries (bad URL, non-64-hex checksum, duplicate target) are rejected an
 | `description` | recommended | Short one-liner for cards/search (fallback when there are no notes). |
 | `note_en` | recommended | Long English note for the details panel. |
 | `note_fa` | recommended | Long Persian note for the فارسی mode of the details panel. |
-| `icon` | no | Square icon as a `data:image/png;base64,...` (or jpeg/svg) data URI, about 128×128. Falls back to coloured initials. |
-| `popularity` | no | Number used by the **Recommended** sort (higher first). Existing extras use `stars × 100`. |
+| `icon` | no | Square icon as a `data:image/png;base64,...` (or jpeg/svg) data URI, about 128×128. Optional: when missing, PayloadSync uses the GitHub repo owner's avatar (`github.com/<owner>.png`), then coloured initials. |
+| `popularity` | no | Number used by the **Popularity** sort (higher first). Existing extras use `stars × 100`. |
+| `tags` | no | Optional list of tags (strings, trimmed and lowercased, e.g. `["gta-vi"]`). `"tags": ["gta-vi"]` groups a payload under the dedicated **GTA VI** section in PayloadSync, regardless of its normal `category`. Invalid values (non-list, non-string, bad characters) reject the catalog. |
 | `extract_file` | no | If the download is a zip, the file to extract from it. |
 
-`category`, `icon`, `popularity`, `note_en` and `note_fa` are extensions understood by PayloadSync on top of the regular payload-catalog format.
+`category`, `tags`, `icon`, `popularity`, `note_en` and `note_fa` are extensions understood by PayloadSync on top of the regular payload-catalog format. `"tags": ["gta-vi"]` groups a payload under the GTA VI section; PayloadSync also recognizes GTA VI keywords/curated ids such as `ps-patch-system` automatically.
