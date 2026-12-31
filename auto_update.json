@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "payloads": {
+    "ps5-account-tools": {
+      "repo": "MangoScango/ps5-account-tools",
+      "asset": "ps5-account-tools-*.elf"
+    },
+    "kstuff-lite-dr": {
+      "repo": "drakmor/kstuff-lite",
+      "asset": "kstuff.elf",
+      "allow_prerelease": true,
+      "note": "Catalog tracks upstream test builds (1.2-dr-test*), which GitHub marks as prereleases."
+    },
+    "wfm-7zip-helper": {
+      "repo": "owendswang/wfm-7zip-helper",
+      "asset": "*.elf"
+    },
+    "app-title": {
+      "repo": "porhe911/App-Title",
+      "asset": "*.elf"
+    },
+    "youtube-update-blocker": {
+      "repo": "Forte500/ps5-youtube-update-blocker",
+      "asset": "*.elf"
+    },
+    "fc27-squad-updater": {
+      "repo": "imanrep/fc27squadupdater",
+      "asset": "*.elf"
+    },
+    "ps5-control-hub": {
+      "repo": "coru182/PS5-Control-Hub",
+      "asset": "ps5-control-hub-v*.elf",
+      "note": "Main payload only; skips ps5-control-hub-diag-*.elf, ps5-control-hub-fwprobe.elf and the .zip bundle."
+    },
+    "ps5-thermal-doctor": {
+      "repo": "Jlozde/PS5-Thermal-Doctor",
+      "asset": "*.elf"
+    },
+    "titan-core": {
+      "repo": "devchmod/TITAN-CORE",
+      "asset": "*.elf"
+    },
+    "psviethoa-overlay": {
+      "repo": "ngophiphuong/PSVIETHOA-OVERLAY",
+      "asset": "*.elf"
+    },
+    "ps5-syslang": {
+      "repo": "owendswang/ps5-syslang",
+      "asset": "*en-US*.elf",
+      "allow_prerelease": true,
+      "note": "English (en-US) build only; upstream marks the current v0.4x rebuilds as prereleases."
+    },
+    "kstuff-ng-p2k": {
+      "repo": "Pharaoh2k/kstuff-ng-p2k",
+      "asset": "*.elf"
+    },
+    "vi-patch": {
+      "repo": "ZiZc3/VI-Patch",
+      "asset": "vi-patch.elf",
+      "note": "Skips PPSA38500-XML.zip, icons.json and payloads.json."
+    },
+    "vicetuner": {
+      "repo": "HSgod/ViceTuner",
+      "asset": "*.elf"
+    },
+    "ps5-fgng": {
+      "repo": "Swordpdf/ps5-fgng",
+      "asset": "ps5-fg-ng-*.elf",
+      "exclude": [
+        "*-lsfg4.elf"
+      ],
+      "note": "Main ELF only; skips the -lsfg4 variant, the lsfg4 kit tarball and SHA256SUMS.txt."
+    },
+    "lpz-framegen": {
+      "repo": "Lilpez/LPZ-Framegen",
+      "asset": "lpz_framegen*.elf"
+    },
+    "gta6-save-to-anything": {
+      "repo": "Noamb15/gta6-save-to-anything",
+      "asset": "GTA6-Save-to-Anything*.exe",
+      "note": "Main PC tool only; skips linux/source archives and the secondary gta6save.exe."
+    },
+    "gta-vi-ps5-patches": {
+      "repo": "Eizovoid/gta-vi-ps5-patches",
+      "asset": "GTA-VI-All-Patches.zip"
+    },
+    "leonida-enhanced-edition": {
+      "repo": "lowbit/leonida-enhanced-edition",
+      "asset": "leonida-ee.elf"
+    },
+    "gta-vi-arabic-patch": {
+      "repo": "0x-402/GTA-VI-PS5-Arabic-Patch",
+      "asset": "GTA-VI-PS5-Arabic-Patch-*.elf"
+    },
+    "loopayeh-webkit-autoloader": {
+      "repo": "Loopayeh/loopayeh-webkit-autoloader",
+      "asset": "loopayeh-webkit-autoloader_v*.elf"
+    },
+    "leonidaloader": {
+      "repo": "tamarindmonkey/ps5-payloads-mirror",
+      "asset": "LeonidaLoader_*.elf",
+      "tag": "payloads-mirror",
+      "version_from": "asset",
+      "note": "Discord-only payload mirrored in the rolling 'payloads-mirror' release; the version is parsed from the asset file name."
+    }
+  }
+}
