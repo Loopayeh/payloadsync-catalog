@@ -39,7 +39,6 @@ Invalid entries (bad URL, non-64-hex checksum, duplicate target) are rejected an
       "note_en": "Longer English description shown in the details panel.",
       "note_fa": "توضیح کامل فارسی برای حالت فارسی.",
       "icon": "data:image/png;base64,...",
-      "featured": false,
       "popularity": 0
     }
   ]
@@ -61,9 +60,7 @@ Invalid entries (bad URL, non-64-hex checksum, duplicate target) are rejected an
 | `note_en` | recommended | Long English note for the details panel. |
 | `note_fa` | recommended | Long Persian note for the فارسی mode of the details panel. |
 | `icon` | no | Square icon as a `data:image/png;base64,...` (or jpeg/svg) data URI, about 128×128. Falls back to coloured initials. |
-| `featured` | no | `true` puts the payload in **Essentials** (shown after the built-in picks unless `featured_rank` is set). |
 | `popularity` | no | Number used by the **Recommended** sort (higher first). Existing extras use `stars × 100`. |
 | `extract_file` | no | If the download is a zip, the file to extract from it. |
-| `featured_rank` | no | Explicit order among featured payloads (lower first). |
 
 `category`, `icon`, `featured`, `popularity`, `note_en` and `note_fa` are extensions understood by PayloadSync on top of the regular payload-catalog format.
