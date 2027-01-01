@@ -123,6 +123,69 @@
       "tag": "poormaz-gta-vi-persian-patch-1.3.12",
       "enabled": false,
       "note": "Manual mirror: Poormaz releases via poormaz.com (no public GitHub repo); assets pinned in the catalog release poormaz-gta-vi-persian-patch-1.3.12."
+    },
+    "ps5sx2-installer": {
+      "repo": "Swordpdf/PS5SX2",
+      "asset": "PS5SX2Installer.elf",
+      "enabled": false,
+      "note": "Pinned manual entry: release tags use the non-semver scheme vk-285-355 (e.g. vk-286-355), which the auto-update version comparison cannot track; update by editing payloads_extra.json."
+    },
+    "ps5sx2-helper": {
+      "repo": "Swordpdf/PS5SX2",
+      "asset": "PS5SXHelper-no-data-mount.elf",
+      "enabled": false,
+      "note": "Pinned manual entry: release tags use the non-semver scheme vk-285-355; update together with PS5SX2 Installer."
+    },
+    "orbit-store": {
+      "repo": "saawant12/orbit-store-ps5",
+      "asset": "orbit_store.elf",
+      "enabled": false,
+      "note": "Pinned manual entry: archived final release v1.9.7; no further upstream releases are expected."
+    },
+    "nexhen": {
+      "repo": "ItsJokerZz/nexHEN",
+      "asset": "nexHEN-PS5.elf",
+      "note": "PS5 payload only; skips nexHEN-PS4.bin and nexHEN-PS4.elf."
+    },
+    "kraken-mount": {
+      "repo": "quer3q/kraken-mount",
+      "asset": "kraken-mount.elf",
+      "note": "Skips payloads.json and SHA256SUMS."
+    },
+    "elnino-autoloader": {
+      "repo": "eymenhuda/elnino-autoloader",
+      "asset": "eymenhuda-elninoautoloader.elf",
+      "enabled": false,
+      "note": "Pinned manual entry: release tags use the elnino-vX.Y.Z prefix, which the auto-update version comparison cannot track; update by editing payloads_extra.json."
+    },
+    "patchdl": {
+      "repo": "knutwurst/ps5-patchdl",
+      "asset": "patchdl_*.elf",
+      "note": "Main ELF only; skips PatchDL_v*.zip and payloads.json."
+    },
+    "recompstore": {
+      "repo": "elripalda/RecompStore",
+      "asset": "RecompStore-Installer.elf",
+      "note": "Installer ELF only; skips PPSA92000.zip and its .sig."
+    },
+    "prospermgr": {
+      "repo": "notmaj0r/ProsperoMgr",
+      "asset": "ProsperoMgr.elf"
+    },
+    "ps5-library": {
+      "repo": "deox1111/ps5-library",
+      "asset": "ps5-library.elf",
+      "note": "Main ELF only; skips ps5-library.elf.sha256 and the archive-relink tarball."
+    },
+    "hearbridge": {
+      "repo": "X-F1REBALL-X/HearBridge-PS5",
+      "asset": "HearBridge-*.elf",
+      "note": "PS5 ELF only; skips ESP32 USB-sink firmware bins and payloads.json."
+    },
+    "porpoise": {
+      "repo": "elripalda/Porpoise",
+      "asset": "Porpoise-*-Installer.elf",
+      "note": "One-step installer ELF only; skips Porpoise-*.zip and Source-Code-*.zip."
     }
   }
 }
