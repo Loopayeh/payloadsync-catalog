@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "ports": {
     "bfpilot": 5905,
     "cheatrunner": 9999,
@@ -13,6 +13,7 @@
     "orbit-play-ps5": 34179,
     "pkg-manager": 8844,
     "pldmgr": 8084,
+    "poormaz-vi-patch": 47972,
     "prefbar": 8998,
     "ps-patch-system": 23900,
     "ps4mount": 8770,

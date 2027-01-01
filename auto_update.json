@@ -102,6 +102,27 @@
       "tag": "payloads-mirror",
       "version_from": "asset",
       "note": "Discord-only payload mirrored in the rolling 'payloads-mirror' release; the version is parsed from the asset file name."
+    },
+    "poormaz-persian-patch-old": {
+      "repo": "Loopayeh/payloadsync-catalog",
+      "asset": "GTA-VI-PS5-Persian-Patch-v1.3.12.elf",
+      "tag": "poormaz-gta-vi-persian-patch-1.3.12",
+      "enabled": false,
+      "note": "Manual mirror: Poormaz releases via poormaz.com (no public GitHub repo); assets pinned in the catalog release poormaz-gta-vi-persian-patch-1.3.12."
+    },
+    "poormaz-persian-patch-slim": {
+      "repo": "Loopayeh/payloadsync-catalog",
+      "asset": "GTA-VI-PS5-Persian-Patch-v1_3_12_01003001-slim.elf",
+      "tag": "poormaz-gta-vi-persian-patch-1.3.12",
+      "enabled": false,
+      "note": "Manual mirror: Poormaz releases via poormaz.com (no public GitHub repo); assets pinned in the catalog release poormaz-gta-vi-persian-patch-1.3.12."
+    },
+    "poormaz-vi-patch": {
+      "repo": "Loopayeh/payloadsync-catalog",
+      "asset": "Poormaz_GTAVI_VI_Patch.elf",
+      "tag": "poormaz-gta-vi-persian-patch-1.3.12",
+      "enabled": false,
+      "note": "Manual mirror: Poormaz releases via poormaz.com (no public GitHub repo); assets pinned in the catalog release poormaz-gta-vi-persian-patch-1.3.12."
     }
   }
 }

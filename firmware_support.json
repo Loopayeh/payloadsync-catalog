@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "payloads": {
     "app-title": "4.03, 9.05, 11.60, 13.00, 13.60",
     "backpork": "1.00-12.70",
@@ -31,6 +31,9 @@
     "orbit-play-ps5": "1.00-13.60",
     "pkg-manager": "1.00-14.42",
     "pldmgr": "1.00-14.42",
+    "poormaz-persian-patch-old": "1.00-13.60, 14.00-14.22",
+    "poormaz-persian-patch-slim": "1.00-13.60, 14.00-14.22",
+    "poormaz-vi-patch": "1.00-13.60",
     "prefbar": "4.00-14.42",
     "ps-patch-system": "3.00-12.70",
     "ps4mount": "1.00-13.60",
